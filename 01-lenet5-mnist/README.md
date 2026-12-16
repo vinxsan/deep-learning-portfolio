@@ -63,7 +63,9 @@ Accuracy on the validation set and on the official test set, mean ± std over 3 
 | 5 | + Dropout | 99.04 ± 0.07 % | 99.04 ± 0.03 % | 545,970 |
 | 6 | + Global pooling | 98.88 ± 0.35 % | 98.89 ± 0.32 % | 52,470 |
  
-![Test accuracy by variant](images/ablation_test_accuracy.png)## Key takeaways
+![Test accuracy by variant](images/ablation_test_accuracy.png)
+
+## Key takeaways
  
 - **The optimizer and the activation do most of the work.** Going from SGD to Adam adds about 3 points of test accuracy, and ReLU with He initialization adds another 1.
 - **Batch Normalization, Dropout and Global pooling show no measurable change in accuracy on MNIST.** Their differences (0.1 point or less) are smaller than the variation between seeds.
